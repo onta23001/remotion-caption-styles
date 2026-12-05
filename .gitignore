@@ -1,0 +1,7 @@
+node_modules/
+out/
+dist/
+.DS_Store
+*.log
+# Aset test produksi (klip Flow + VO asli) — jangan ikut ter-commit.
+public/test/
